@@ -13,10 +13,13 @@ This project analyses the dead loads and live loads acting on a multistoried rei
 - Dead load from the structure's self-weight and finishes
 - Live load based on residential occupancy
 - Load distribution on frames **C1234** and **2ABCD**
+- Design of two-way slabs
 
 ## Files
-- `CE410_Load_Analysis_Report.pdf`: full report
-- `CE410_Load_Analysis_Report.docx`: editable version
+- **Project report**: PDF and editable version
+- **Calculation sheets**: load and slab design calculations
+- **AutoCAD drawings**: structural drawing sheets S01 to S08
+- **Analysis diagrams**: DXF files (zipped)
 
 ## Note
 This is an academic project. You're welcome to use it for learning, but please give credit if you reuse any part of it.

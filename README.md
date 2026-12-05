@@ -9,6 +9,10 @@ Course project for **CE 410 (Concrete Structures Design Sessional)**, Department
 ## About
 This project analyses the dead loads and live loads acting on a multistoried reinforced concrete (RC) residential building at Uttar Badda, Dhaka, built on a 46'6" × 36'6" plot. Loads are calculated following the Bangladesh National Building Code (BNBC).
 
+## Drawings
+![Typical floor plan](floor_plan.png)
+![C1234 frame bending moment, dead load](bmd_C1234_dead_load.png)
+
 ## Scope
 - Dead load from the structure's self-weight and finishes
 - Live load based on residential occupancy

@@ -1,2 +1,22 @@
-# ce410-rc-building-load-analysis
-CE 410 project (East West University): dead and live load analysis of a multistoried RC residential building at Uttar Badda, Dhaka.
+# Dead and Live Load Analysis of a Multistoried RC Residential Building
+
+Course project for **CE 410 (Concrete Structures Design Sessional)**, Department of Civil Engineering, East West University, Dhaka.
+
+**Author:** Md Mohiuddin
+
+**Course teacher:** Engr. Md. Taki Tajwar (TAJWAR) 
+
+## About
+This project analyses the dead loads and live loads acting on a multistoried reinforced concrete (RC) residential building at Uttar Badda, Dhaka, built on a 46'6" × 36'6" plot. Loads are calculated following the Bangladesh National Building Code (BNBC).
+
+## Scope
+- Dead load from the structure's self-weight and finishes
+- Live load based on residential occupancy
+- Load distribution on frames **C1234** and **2ABCD**
+
+## Files
+- `CE410_Load_Analysis_Report.pdf`: full report
+- `CE410_Load_Analysis_Report.docx`: editable version
+
+## Note
+This is an academic project. You're welcome to use it for learning, but please give credit if you reuse any part of it.
